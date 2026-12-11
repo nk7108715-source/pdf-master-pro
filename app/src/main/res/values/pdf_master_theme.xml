@@ -1,0 +1,1 @@
+<resources><style name="PdfMasterTheme" parent="android:style/Theme.Material.Light.NoActionBar"><item name="android:windowBackground">#FFFFFF</item><item name="android:colorAccent">#B91C1C</item></style></resources>
